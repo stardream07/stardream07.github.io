@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="Inderpreet Kaur, a student software developer from the hills. Interactive fiction, winter travel planning and tools for software testing.">
+  <title>Inderpreet Kaur · Starlight — Software Developer</title>
+  <link rel="icon" href="assets/seven.svg">
+  <link rel="stylesheet" href="archive.css">
+
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to the projects</a>
+  <nav class="mast" aria-label="Primary">
+    <a class="crest" href="#cover" aria-label="Starlight home"><span aria-hidden="true">✦</span>starlight</a>
+    <div id="menu">
+      <a href="#projects">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a class="cv" href="https://drive.google.com/file/d/1utY2Hc8AowvPnuwFb9NGqp5zZz0F0kLO/view?usp=drive_link">Résumé</a><a href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+    <button id="motion" aria-label="Pause motion" title="Pause motion" hidden><span></span></button>
+    <button id="toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+  </nav>
+  <header id="cover" class="cover">
+    <div class="court" aria-hidden="true">
+      <picture>
+        <source media="(max-width: 700px), (max-width: 1024px) and (orientation: portrait)" srcset="web/Starlight-mobile-poster.webp">
+        <img src="web/Starlight-poster.webp" alt="" width="1672" height="940" fetchpriority="high">
+      </picture>
+      <video muted playsinline preload="none" disablepictureinpicture tabindex="-1"
+        data-desktop="web/Starlight.mp4" data-mobile="web/Starlight-mobile.mp4"></video>
+    </div>
+    <div class="intro">
+      <div class="seven" aria-hidden="true"><span>✦</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✦</span></div>
+      <h1>Inderpreet <span>Kaur</span></h1>
+      <p class="role">Software Developer</p>
+      <div class="choices"><a href="#prologue">Follow Aster <span aria-hidden="true">↓</span></a></div>
+    </div>
+    <div class="flight-links">
+      <a href="https://github.com/stardream07">GitHub <span aria-hidden="true">↗</span></a>
+      <button class="replay" type="button" hidden>Replay flight</button>
+    </div>
+  </header>
+<main>
+  <section class="sequence" id="prologue" aria-label="Prologue, Prince Aster">
+    <div class="frame">
+      <div class="sunset" role="img" aria-label="A white dragon bends to meet a woman on a palace balcony at sunset."></div>
+      <div class="petals" aria-hidden="true"></div>
+      <div class="boast">
+        <p class="folio">Prologue &nbsp; / &nbsp; The White Court</p>
+        <h2>“I am <i>Aster,</i></h2>
+        <p>First Prince of the White Court, Keeper of the Royal Archive, and—”</p>
+        <button class="advance" data-turn>Let him finish <span>↓</span></button>
+      </div>
+      <div class="slice" aria-hidden="true"><div></div></div>
+      <div class="impact" aria-hidden="true"></div>
+      <div class="punch">
+        <div class="whoosh" aria-hidden="true">Poof!</div>
+        <div class="mini"><div class="sprite proud" role="img" aria-label="Aster, now very small and very embarrassed."></div></div>
+        <div class="reply">
+          <div class="bubble"><p id="speech" aria-live="polite">You saw the big version, right?</p></div>
+          <button data-chat hidden>How long does the spell last?</button>
+          <a href="#projects" class="advance">Show me the archive <span>↓</span></a>
+        </div>
+      </div>
+      <a class="skipstory" href="#projects">Skip to work &nbsp; ↘</a>
+    </div>
+  </section>
+  <section id="projects" aria-label="Selected projects">
+    <article class="sequence" id="nyxoria" aria-labelledby="title-n">
+      <div class="frame">
+        <div class="world">
+          <div class="plate library" role="img" aria-label="The archivist holds a book as leaves spiral through a tower of golden stairs."></div>
+          <div class="papers" aria-hidden="true"></div>
+          <div class="vignette"></div>
+        </div>
+        <div class="column">
+          <p class="folio">I &nbsp; / &nbsp; Interactive fiction</p>
+          <h2 id="title-n">Nyxoria</h2>
+          <p class="teaser">What if authors could design the room you read in?</p>
+          <p class="tech">React &nbsp; · &nbsp; TypeScript</p>
+          <button data-turn class="advance">Open the book <span>↘</span></button>
+          <div class="links"><button type="button" data-notes="nyxoria" aria-haspopup="dialog">Build notes</button><a href="https://stardream07.github.io/Nyxoria/">Visit Nyxoria ↗</a><a href="https://github.com/stardream07/Nyxoria" aria-label="View code for Nyxoria">Code ↗</a></div>
+        </div>
+        <div class="perform reading">
+          <div class="bookwrap">
+            <div class="book" data-sample>
+              <div class="wing verso">
+                <span class="sprite reader" aria-hidden="true"></span>
+                <p data-library-line>“I marked my favourite paragraph. You may borrow it.”</p>
+              </div>
+              <div class="wing recto">
+                <div class="chaptermark">Chapter I</div>
+                <p>By sunrise, every book had found its reader. All except the one that kept following me.</p>
+                <button data-reading aria-pressed="false">Quiet mode</button>
+              </div>
+              <div class="pagefold" aria-hidden="true"><div class="binding">
+                <div class="foil"><div>✧</div><em>Nyxoria</em><span>Volume I</span></div>
+              </div><div class="back"></div></div>
+            </div>
+          </div>
+        </div>
+        <nav class="editions" aria-label="Jump to a project"><a href="#nyxoria" aria-current="true"><b>I</b>Nyxoria</a><a href="#pahaar" ><b>II</b>PAHAAR</a><a href="#flakehunter" ><b>III</b>Flakehunter</a><a href="#velaris" ><b>IV</b>Velaris</a></nav><dialog id="notes-nyxoria" aria-labelledby="name-nyxoria">
+    <form method="dialog"><button aria-label="Close notes" autofocus>×</button></form>
+    <div class="folio">From my notebook &nbsp; / &nbsp; 01</div>
+    <h2 id="name-nyxoria">Nyxoria</h2><p>In this fiction archive, writers choose the palette, illustrations and chapter effects. Readers can set the decoration aside and focus on the words.</p><p>The writer sets the scene. A separate reading preference lets the reader quiet it. In the demo, drafts, accounts and bookmarks stay in that browser on that device.</p>
+    <div class="links"><a href="https://stardream07.github.io/Nyxoria/">Visit Nyxoria ↗</a><a href="https://github.com/stardream07/Nyxoria" aria-label="View code for Nyxoria">Code ↗</a></div></dialog>
+      </div>
+    </article>
+
+    <article class="sequence" id="pahaar" aria-labelledby="title-p">
+      <div class="frame">
+        <div class="world">
+          <div class="plate valley" role="img" aria-label="A steam train crosses the snowy hills of Himachal Pradesh."></div>
+          <div class="sweep" aria-hidden="true"><canvas width="600" height="400"></canvas></div>
+          <div class="crossing" aria-hidden="true"><svg viewBox="0 0 1800 700" xmlns="http://www.w3.org/2000/svg" fill="#1a213c" stroke="#171b34" stroke-width="2" stroke-linejoin="round">
+<defs>
+<linearGradient id="masonry" x1="0" y1="0" x2=".06" y2=".88"><stop stop-color="#ffe0bd"/><stop offset=".46" stop-color="#b7a9be"/><stop offset="1" stop-color="#63769d"/></linearGradient>
+<linearGradient id="crimson" x1="0" x2=".1" y2=".91"><stop stop-color="#f75d48"/><stop offset=".4" stop-color="#b52939"/><stop offset=".94" stop-color="#660e2c"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2=".65"><stop stop-color="#ffe6ae"/><stop offset=".55" stop-color="#ffcb76"/><stop offset="1" stop-color="#ef9461"/></linearGradient>
+<pattern id="brick" width="62" height="26" patternUnits="userSpaceOnUse"><path d="M0 0H62M0 13H62M12 13V26M43 0V13" stroke="#433459" stroke-width="1.5" opacity=".55"/><path d="M0 2H43M12 15H48" stroke="#fff2e1" opacity=".4" stroke-width="1"/></pattern>
+<pattern id="bridge" width="240" height="590" patternUnits="userSpaceOnUse" x="30" y="240">
+  <path id="arch" d="M-1 1H241V586H216L204 155A82 96 0 0 0 40 155L32 586H-1Z" fill="url(#masonry)" stroke="none"/>
+  <use href="#arch" fill="url(#brick)" opacity=".2" transform="translate(5,5)"/>
+  <path d="M0 0H240V580H220L208 147A87 110 0 0 0 34 147L22 580H0Z" fill="url(#brick)" stroke="none"/>
+  <path d="M19 590 29 154A92 110 0 0 1 213 154L225 590" fill="none" stroke-width="12" stroke="#61516a"/>
+  <path d="M19 590 29 154A92 110 0 0 1 213 154L225 590" fill="none" stroke-width="11" stroke="#ffd5b4" stroke-dasharray="17 2"/>
+  <path d="M57 580 65 157Q63 73 137 64 119 57 102 64 36 79 37 159L25 580Z" fill="#393c69" stroke="#323452"/>
+  <path d="M125 20H240V43L130 37 87 35 0 40V17Z" fill="#795468" opacity=".6" stroke="none"/>
+  <path d="M25 21V66L13 81H0V21M218 21V66L227 81H240V21" fill="#aa8992" stroke="#685676"/>
+  <path d="M0 20H240M0 26H240" stroke="#322239" stroke-width="3"/>
+</pattern>
+<pattern id="sleepers" width="14" height="17" x="0" y="231" patternUnits="userSpaceOnUse"><path d="M1 0H9V9H1Z"/></pattern>
+<pattern id="windows" width="19" height="24" x="12" y="15" patternUnits="userSpaceOnUse"><rect x="2" y="2" width="14" height="20" rx="2" fill="url(#glass)"/><path d="M3 10H16M9 3V21" stroke-width="1"/><path d="M3 4L6 4 3 16Z" fill="#fff" stroke="none"/></pattern>
+<g id="wheel"><circle r="11"/><circle r="8" fill="#513149" stroke="#9887a0"/><path d="M-8 0H8M0-8V8M-6-6L6 6M6-6L-6 6"/><circle r="3" fill="#bda1a1"/></g>
+<g id="carriage">
+<path d="M0 64H170M10 58H160" stroke-width="6"/>
+<use href="#wheel" x="21" y="66"/><use href="#wheel" x="45" y="66"/><use href="#wheel" x="120" y="66"/><use href="#wheel" x="144" y="66"/>
+<rect x="7" y="6" width="151" height="51" fill="url(#crimson)"/>
+<rect x="12" y="15" width="143" height="24" fill="url(#windows)" stroke-width="1"/>
+<path d="M9 44H157M9 52H157" stroke="#f3bf67" stroke-width="1.6"/>
+<path d="M1 8Q1 1 20 1H148Q164 2 165 9Z" fill="#596883"/>
+<path d="M0 5Q1 0 20 0L45 2 80-1 105 1 144-1Q157-1 162 4L80 3 53 6 27 4Z" fill="#faeee8" stroke="none"/>
+<path d="M11 8V57M154 8V57" stroke="#3b1029" stroke-width="4"/>
+</g>
+</defs>
+<rect x="-5" y="240" width="1810" height="480" fill="url(#bridge)" stroke="none"/>
+<path d="M0 236H1800V249L1740 247 1690 252 1540 247 1460 250 1280 248 1230 252 990 247 920 252 700 248 620 253 400 247 300 252 120 248 0 251Z" fill="#fff3e9" stroke="#736a85"/>
+<rect width="1800" height="10" y="231" fill="url(#sleepers)"/>
+<path d="M0 231H1800M0 257H1800" stroke-width="5"/>
+<g id="train" transform="translate(680,153)">
+<g id="steam" fill="#fff5ea" stroke="none" opacity=".94"></g>
+<use href="#carriage" x="-650"/><use href="#carriage" x="-486"/><use href="#carriage" x="-322"/>
+<path d="M-160 65H-4L8 75H-30L-40 70H-160" stroke-width="5"/>
+<path d="M-131 26H-15V60H-132Z" fill="url(#crimson)"/>
+<path d="M-149 1H-102V54H-149Z" fill="url(#crimson)"/>
+<rect x="-145" y="6" width="40" height="31" fill="url(#windows)"/>
+<path d="M-155 3Q-150 -5 -140 -5H-108Q-97 -4 -95 3Z" fill="#393451"/>
+<path d="M-155-2Q-139 -10 -99 -4" stroke="#fff2e7" stroke-width="5"/>
+<rect x="-101" y="20" width="88" height="33" rx="13" fill="url(#crimson)"/>
+<ellipse cx="-15" cy="37" rx="10" ry="17"/>
+<circle cx="-13" cy="34" r="7" fill="#ffdc94" stroke="#c37a4e"/>
+<path d="M-95 25H-30M-145 48H-106M-90 20V52M-37 20V52" stroke="#f9c57b"/>
+<path d="M-33 20 -37 -5H-16L-19 20Z" fill="#25243b"/>
+<rect x="-41" y="-9" width="28" height="6" rx="3" fill="#3c3245"/>
+<path d="M-82 20V13Q-75 1 -67 13V20M-62 20V12Q-55 4 -48 13V20Z" fill="#31192c"/>
+<path d="M-35 7H-17M-33 12H-19" stroke="#c5a176"/>
+<use href="#wheel" x="-137" y="66"/><use href="#wheel" x="-111" y="66"/>
+<use href="#wheel" transform="translate(-80,60) scale(1.55)"/><use href="#wheel" transform="translate(-44,60) scale(1.55)"/>
+<use href="#wheel" x="-15" y="66"/>
+<path id="rod" d="M-80 60H-44L-23 57" stroke="#cf9390" stroke-width="4"/>
+</g>
+</svg>
+</div>
+          <div class="flurries" aria-hidden="true"></div>
+          <div class="vignette"></div>
+        </div>
+        <div class="column">
+          <p class="folio">II &nbsp; / &nbsp; Winter travel</p>
+          <h2 id="title-p">PAHAAR</h2>
+          <p class="teaser">A visitor wants to see snow. A local needs to get home.</p>
+          <p class="tech">JavaScript &nbsp; · &nbsp; IndexedDB</p>
+          <button class="advance" data-turn>Check the return trip <span>↘</span></button>
+          <div class="links"><button type="button" data-notes="pahaar" aria-haspopup="dialog">Build notes</button><a href="https://stardream07.github.io/pahaar/">Try PAHAAR ↗</a><a href="https://github.com/stardream07/pahaar" aria-label="View code for PAHAAR">Code ↗</a></div>
+        </div>
+        <div class="perform ticketplace">
+          <div class="ticket">
+            <div class="ticket-top">VAAPSI &nbsp; • &nbsp; Return simulation <b>16:00</b></div>
+            <div class="stations">Shimla <span>⇄</span> Kufri</div>
+            <fieldset data-trip>
+              <legend>Two families can leave in the morning. Only one return place remains.</legend>
+              <label><input type="checkbox" data-reserved> Give family A the last place</label>
+              <output data-return aria-live="polite"></output>
+            </fieldset>
+            <div class="stub"><div></div><b id="capacity">1 left</b></div>
+          </div>
+          <p class="remark" data-train-line>“Did you plan the way back?”</p>
+        </div>
+        <nav class="editions" aria-label="Jump to a project"><a href="#nyxoria" ><b>I</b>Nyxoria</a><a href="#pahaar" aria-current="true"><b>II</b>PAHAAR</a><a href="#flakehunter" ><b>III</b>Flakehunter</a><a href="#velaris" ><b>IV</b>Velaris</a></nav><dialog id="notes-pahaar" aria-labelledby="name-pahaar">
+    <form method="dialog"><button aria-label="Close notes" autofocus>×</button></form>
+    <div class="folio">From my notebook &nbsp; / &nbsp; 02</div>
+    <h2 id="name-pahaar">PAHAAR</h2><p>They’re on the same road. PAHAAR matches travellers with places in Himachal Pradesh and helps them plan a winter trip, including the return journey.</p><p>I modelled outward and return capacity together. The tricky part was handling two people trying to take the last place at the same time.</p><p>VAAPSI checks the trip home on three simulated routes. Try this example from the Shimla to Kufri route.</p><p>The browser demo uses IndexedDB transactions across tabs. A separate AWS version uses conditional writes in DynamoDB for shared trips.</p><p>Prices and road reports are examples. <a href="https://github.com/stardream07/pahaar/blob/main/GUIDE.md">Read the simulation assumptions</a>.</p>
+    <div class="links"><a href="https://stardream07.github.io/pahaar/">Try PAHAAR ↗</a><a href="https://github.com/stardream07/pahaar" aria-label="View code for PAHAAR">Code ↗</a></div></dialog>
+      </div>
+    </article>
+
+    <article class="sequence" id="flakehunter" aria-labelledby="title-f">
+      <div class="frame">
+        <div class="world">
+          <div class="halftone"></div>
+          <div class="evidencepanel"><div class="oldart" role="img" aria-label="The archivist holds up a magnifying glass to a ghost emerging from a receipt."></div></div>
+          <div class="zoompanel" aria-hidden="true"><div class="oldart"></div></div>
+          <div class="laugh" aria-hidden="true">Hehe!</div>
+        </div>
+        <div class="column">
+          <p class="folio">III &nbsp; / &nbsp; Developer tools</p>
+          <h2 id="title-f">Flakehunter</h2>
+          <p class="teaser">Why does a ₹100 cart sometimes cost ₹80?</p>
+          <p class="tech">Vitest &nbsp; · &nbsp; Node.js</p>
+          <button data-turn class="advance">Run the test <span>↘</span></button>
+          <div class="links"><button type="button" data-notes="flakehunter" aria-haspopup="dialog">Build notes</button><a href="https://github.com/stardream07/flakyhunter/blob/main/runs/night-log.json">Run log ↗</a><a href="https://github.com/stardream07/flakyhunter" aria-label="View code for Flakehunter">Code ↗</a></div>
+        </div>
+        <div class="perform register">
+          <div class="proof">
+            <div class="ledgerhead">The haunted checkout &nbsp; · &nbsp; Test 03</div>
+            <div class="sum">Expected ₹100 <span>→</span> <strong id="total">₹80</strong></div>
+            <fieldset data-demo>
+              <legend class="visually-hidden">Reproduce the coupon bug</legend>
+              <label><input type="checkbox" data-coupon checked> Run the coupon test first</label>
+              <label><input type="checkbox" data-fresh> Give each test a fresh cart</label>
+              <div class="slip" aria-live="polite"><strong id="verdict">Failed</strong><output data-result></output></div>
+            </fieldset>
+          </div>
+          <p class="remark" data-case-line>“That coupon followed us into the next test.”</p>
+        </div>
+        <nav class="editions" aria-label="Jump to a project"><a href="#nyxoria" ><b>I</b>Nyxoria</a><a href="#pahaar" ><b>II</b>PAHAAR</a><a href="#flakehunter" aria-current="true"><b>III</b>Flakehunter</a><a href="#velaris" ><b>IV</b>Velaris</a></nav><dialog id="notes-flakehunter" aria-labelledby="name-flakehunter">
+    <form method="dialog"><button aria-label="Close notes" autofocus>×</button></form>
+    <div class="folio">From my notebook &nbsp; / &nbsp; 03</div>
+    <h2 id="name-flakehunter">Flakehunter</h2><p>A coupon leaked from one test into another. Flakehunter shuffles the tests, reproduces the failure, then checks the same orders with a fresh cart for each test.</p><p>I used the same shuffled orders before and after changing the fixture. That let me check whether the fix held up when the coupon ran first.</p><p>In the recorded December 22–23 run, 143 of 280 baseline orders failed. All 840 candidate orders passed with the isolated fixture.</p>
+    <div class="links"><a href="https://github.com/stardream07/flakyhunter/blob/main/runs/night-log.json">Run log ↗</a><a href="https://github.com/stardream07/flakyhunter" aria-label="View code for Flakehunter">Code ↗</a></div></dialog>
+      </div>
+    </article>
+
+    <article class="sequence" id="velaris" aria-labelledby="title-v">
+      <div class="frame">
+        <div class="world">
+          <div class="plate study" role="img" aria-label="A royal seal on a letter in a frost-covered study. Beside an empty throne lies a fallen goblet."></div>
+          <div class="vignette"></div>
+          <div class="inset" aria-hidden="true"></div>
+        </div>
+        <div class="column">
+          <p class="folio">IV &nbsp; / &nbsp; Visual novel</p>
+          <h2 id="title-v">Velaris<span>The Veiled Murder</span></h2>
+          <p class="teaser">The heir is dead. The door is locked from inside. Every ward is intact.</p>
+          <p class="tech">JavaScript &nbsp; · &nbsp; Solidity</p>
+          <button class="advance" data-turn>Break the seal <span>↘</span></button>
+          <div class="links"><button type="button" data-notes="velaris" aria-haspopup="dialog">Build notes</button><a href="https://github.com/stardream07/Velaris">Code · spoilers ↗</a><a href="https://github.com/stardream07/Velaris/blob/main/js/game-engine.js">Game engine ↗</a></div>
+        </div>
+        <div class="perform correspondence">
+          <div class="envelope">
+            <div class="missive">
+              <fieldset data-guilds>
+                <legend>Choose your guild</legend>
+                <div class="routes">
+                  <label><input type="radio" name="guild" value="scholar" checked><span>Arcane<br>Scholar</span></label>
+                  <label><input type="radio" name="guild" value="fixer"><span>Underworld<br>Fixer</span></label>
+                  <label><input type="radio" name="guild" value="inquisitor"><span>High Court<br>Inquisitor</span></label>
+                </div>
+                <div class="clue">
+                  <strong id="exhibit">I &nbsp; / &nbsp; Toxicology</strong>
+                  <output data-evidence aria-live="polite">Select a guild to uncover a clue.</output>
+                </div>
+              </fieldset>
+            </div>
+            <div class="flap" aria-hidden="true"></div>
+            <div class="fold" aria-hidden="true"><b>✦</b></div>
+          </div>
+          <p class="remark" data-velaris-line>“That seal belongs to the Crown. Who sent this?”</p>
+        </div>
+        <nav class="editions" aria-label="Jump to a project"><a href="#nyxoria" ><b>I</b>Nyxoria</a><a href="#pahaar" ><b>II</b>PAHAAR</a><a href="#flakehunter" ><b>III</b>Flakehunter</a><a href="#velaris" aria-current="true"><b>IV</b>Velaris</a></nav><dialog id="notes-velaris" aria-labelledby="name-velaris">
+    <form method="dialog"><button aria-label="Close notes" autofocus>×</button></form>
+    <div class="folio">From my notebook &nbsp; / &nbsp; 04</div>
+    <h2 id="name-velaris">Velaris</h2><p>In this fantasy mystery, the guild you join changes the evidence you find and the witnesses you can question. Three investigations lead to the same sealed study.</p><p>I built the investigation around three different routes through the evidence. Each guild needs enough clues to solve the same case without seeing the other two routes.</p><p>The JavaScript engine tracks clues and interviews for each guild. The game has a wallet-free demo mode and a separate accusation system built with Solidity for the Avalanche Fuji testnet.</p>
+    <div class="links"><a href="https://github.com/stardream07/Velaris">Code · spoilers ↗</a><a href="https://github.com/stardream07/Velaris/blob/main/js/game-engine.js">Game engine ↗</a></div></dialog>
+      </div>
+    </article>
+  </section>
+  <section id="about" class="afterword">
+    <div class="desk" role="img" aria-label="The archivist at a laptop sketches a familiar mountain railway. Aster sleeps beside her."></div>
+    <div class="biography">
+      <p class="folio">Afterword &nbsp; / &nbsp; About</p>
+      <h2>I’m <i>Inderpreet Kaur.</i></h2>
+      <div class="study-line">9.4 CGPA <a href="https://drive.google.com/file/d/1utY2Hc8AowvPnuwFb9NGqp5zZz0F0kLO/view?usp=drive_link">View résumé <span aria-hidden="true">↗</span></a></div>
+      <p>I go by Starlight online. I’m a student developer from a hill station. The same snowfall can be the highlight of someone’s holiday and the reason someone else gets home late. That’s where <a href="#pahaar">PAHAAR</a> began.</p>
+      <p>When I’m building a story, I want to know what happens if you ask the wrong witness a question. When I’m debugging, I want to know why a test passed five minutes ago.</p>
+      <p>I’m looking for a software development internship. I especially like building interfaces that help people understand complicated systems.</p>
+      <a class="advance" href="#skills">To the observatory <span>↓</span></a>
+    </div>
+  </section>
+  <section id="skills" class="observatory">
+    <div>
+      <p class="folio">The observatory &nbsp; / &nbsp; Skills</p>
+      <h2>Tools I use</h2>
+      <p class="instruction">Choose a star to see what I built with it.</p>
+      <div class="skill-info" aria-live="polite"></div>
+    </div>
+    <div class="orrery"><div class="dial"><div class="hand"></div></div><div class="chart" role="group" aria-label="Select a technology to see where I used it">
+        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width=".19" aria-hidden="true">
+          <circle cx="50" cy="50" r="49" stroke-dasharray=".2 1.51" stroke-width="1.8"/>
+          <circle cx="50" cy="50" r="47"/><circle cx="50" cy="50" r="41"/>
+          <ellipse cx="50" cy="50" rx="46" ry="24" transform="rotate(-31 50 50)"/>
+          <ellipse cx="50" cy="50" rx="46" ry="24" transform="rotate(60 50 50)"/>
+          <path d="M50 12 75 30 79 62 54 83 23 71 20 40 50 12 47 48 23 71 M47 48 75 30" stroke="#eed8aa" stroke-width=".27"/>
+        </svg>
+        <button style="--x:50%;--y:12%" data-kind="Languages" data-description="I use types to keep story settings and reader preferences distinct." data-project="Nyxoria" data-id="nyxoria">TypeScript</button>
+        <button style="--x:75%;--y:30%" data-kind="Frontend" data-description="I use components to switch between the library, the shelves and the reading room." data-project="Nyxoria" data-id="nyxoria">React</button>
+        <button style="--x:79%;--y:62%" data-kind="Databases" data-description="I use transactions to check the remaining places on both legs of a trip." data-project="PAHAAR" data-id="pahaar">IndexedDB</button>
+        <button style="--x:54%;--y:83%" data-kind="Languages" data-description="I track what each guild has discovered and which witnesses it can question." data-project="Velaris" data-id="velaris">JavaScript</button>
+        <button style="--x:23%;--y:71%" data-kind="Smart contracts" data-description="The accusation contract runs separately from the wallet-free story demo." data-project="Velaris" data-id="velaris">Solidity</button>
+        <button style="--x:20%;--y:40%" data-kind="Testing" data-description="I replay shuffled test orders to isolate a shared cart fixture." data-project="Flakehunter" data-id="flakehunter">Vitest</button>
+        <button style="--x:47%;--y:48%" data-kind="Backend tools" data-description="I run the test-order experiments and record the results for comparison." data-project="Flakehunter" data-id="flakehunter">Node.js</button>
+      </div>
+</div>
+  </section>
+  <section id="experience">
+    <div class="logtitle"><p class="folio">Field notes &nbsp; / &nbsp; Experience</p>
+      <h2>In the<br><i>making.</i></h2>
+      <p>Project milestones from my public repositories in 2026.</p>
+      <div class="print" aria-hidden="true"><div class="proofimage"></div></div>
+    </div>
+    <ol>
+      <li><time datetime="2026-04-11">11 Apr 2026</time><a href="#velaris">Velaris ↗</a><p>Three guilds investigate the same locked room.</p></li>
+      <li><time datetime="2026-11-30">30 Nov 2026</time><a href="https://github.com/stardream07/ProjectBlob">Project Blob ↗</a><p>A desktop companion with a C++ face and controls for what it can see.</p></li>
+      <li><time datetime="2026-12-04">04 Dec 2026</time><a href="#nyxoria">Nyxoria ↗</a><p>Story-specific reading rooms with a distraction-free option.</p></li>
+      <li><time datetime="2026-12-20">20 Dec 2026</time><a href="#pahaar">PAHAAR ↗</a><p>A return journey check for winter trips in Himachal Pradesh.</p></li>
+      <li><time datetime="2026-12-23">23 Dec 2026</time><a href="#flakehunter">Flakehunter ↗</a><p>A reproducible test-order failure and a comparison of isolated fixtures.</p></li>
+      </ol>
+  </section>
+</main>
+<footer id="contact">
+    <div class="farewell">
+      <div class="folio">Epilogue &nbsp; / &nbsp; Contact</div>
+      <h2>Until our paths<br>cross again.</h2>
+      <p>I’m looking for a software development internship.</p>
+      <div class="links email-row">
+        <a href="mailto:inderpreet2k6@gmail.com">inderpreet2k6@gmail.com</a>
+        <button type="button" hidden data-copy-email aria-live="polite">Copy email</button>
+      </div>
+      <div class="links contact-links">
+        <a href="https://www.linkedin.com/in/inderpreet-k-578025371/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://drive.google.com/file/d/1utY2Hc8AowvPnuwFb9NGqp5zZz0F0kLO/view?usp=drive_link">Résumé <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/stardream07">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="#cover">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+    <canvas class="far-flight" width="240" height="140" aria-hidden="true"></canvas>
+    <div class="asleep">
+        <div class="sprite sleeping" role="img" aria-label="Prince Aster sleeps curled around a star-shaped biscuit."></div>
+        <button hidden data-wake>Wake the prince</button>
+        <p class="aside" role="status" data-answer></p>
+      </div>
+
+  </footer>
+<script src="dragon.js"></script>
+<script src="flight.js"></script>
+<script src="archive.js"></script>
+
+</body>
+</html>
